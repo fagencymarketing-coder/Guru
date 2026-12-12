@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<title>Живая обложка ВК — фигура вправо</title><link rel="stylesheet" href="brand.css">
+<style>
+  /* Живая обложка для мобильного приложения ВК: 1080×1920 (9:16).
+     Интерфейс перекрывает верх (системная строка, шапка) и нижнюю треть
+     (название сообщества, кнопки). Значимое держим в полосе y 300…1260.
+     Лицо Махараджа — около y 1010, заведомо выше нижней перекрытой зоны.
+     Мелкая строка про учеников и сайт в вертикальный кадр не влезает,
+     не перекрывшись интерфейсом, — она вынесена во второй кадр.
+     Градиент только белый↔оранжевый: промежуточные тона — осветления #ff8234. */
+  body{background:linear-gradient(170deg, #ffffff 0%, #ffffff 42%, #ff8234 100%);
+       color:var(--black);}
+  .photo{position:absolute;left:330px;top:945px;height:975px;z-index:2;}
+  .block{position:absolute;left:160px;top:412px;width:760px;z-index:3;text-align:center;}
+  .hh{color:var(--red);font-weight:500;font-size:32px;letter-spacing:.24em;
+      text-transform:uppercase;}
+  .name{font-weight:700;font-size:54px;line-height:1.14;letter-spacing:.01em;margin-top:32px;}
+  .stroke{display:block;width:380px;height:auto;margin:0 auto 46px;}
+</style></head>
+<body data-w="1080" data-h="1920">
+  <img class="photo" src="../../assets/photo/gurumaharaj_mic_2x.png" alt="">
+  <div class="block">
+    <img class="stroke" src="../../assets/brand/feathers/pero_orange_horiz.png" alt="">
+    <div class="hh">Его Святейшество</div>
+    <div class="name">Бхакти Бхагаватамрита<br>Кешава Свами Махарадж</div>
+  </div>
+</body></html>

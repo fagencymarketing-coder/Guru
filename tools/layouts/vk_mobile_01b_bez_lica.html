@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<title>Живая обложка ВК — без лица</title><link rel="stylesheet" href="brand.css">
+<style>
+  /* Кадр без портрета: лицо на обложке и лицо на аватарке сталкиваются,
+     а аватарка перекрывает обложку снизу слева и в свёрнутой шапке.
+     Единственное лицо остаётся на аватарке, обложка работает именем и пером.
+     Боковая обрезка ВК: видимая полоса примерно x 100…980 из 1080,
+     поэтому блок сужен до 760 px. Градиент только белый↔оранжевый. */
+  body{background:linear-gradient(170deg, #ffffff 0%, #ffffff 44%, #ff8234 100%);
+       color:var(--black);}
+  .block{position:absolute;left:160px;top:560px;width:760px;z-index:3;text-align:center;}
+  .hh{color:var(--red);font-weight:500;font-size:32px;letter-spacing:.24em;
+      text-transform:uppercase;}
+  .name{font-weight:700;font-size:58px;line-height:1.16;letter-spacing:.01em;margin-top:34px;}
+  .stroke{display:block;width:420px;height:auto;margin:0 auto 54px;}
+</style></head>
+<body data-w="1080" data-h="1920">
+  <div class="block">
+    <img class="stroke" src="../../assets/brand/feathers/pero_orange_horiz.png" alt="">
+    <div class="hh">Его Святейшество</div>
+    <div class="name">Бхакти Бхагаватамрита<br>Кешава Свами Махарадж</div>
+  </div>
+</body></html>
