@@ -1,0 +1,41 @@
+@font-face { font-family: 'Cygre'; src: url('../../assets/brand/fonts/Cygre-Regular.ttf'); font-weight: 400; }
+@font-face { font-family: 'Cygre'; src: url('../../assets/brand/fonts/Cygre-Medium.ttf');  font-weight: 500; }
+@font-face { font-family: 'Cygre'; src: url('../../assets/brand/fonts/Cygre-Bold.ttf');    font-weight: 700; }
+@font-face { font-family: 'Cygre'; src: url('../../assets/brand/fonts/Cygre-Black.ttf');   font-weight: 900; }
+
+:root{
+  --orange:#ff8234; --red:#ce3b2c; --black:#1e1f1e; --gray:#b0afaf; --white:#ffffff;
+  --pad: 72px;              /* базовое поле макета */
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{width:100%;height:100%;}
+body{
+  font-family:'Cygre',sans-serif; -webkit-font-smoothing:antialiased;
+  position:relative; overflow:hidden;
+}
+
+/* слои */
+.bg{position:absolute;inset:0;z-index:0;}
+.bg img{width:100%;height:100%;object-fit:cover;}
+.feather{position:absolute;z-index:1;pointer-events:none;}
+.content{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;padding:var(--pad);}
+
+/* типографика по брендбуку: заголовки Black, интерлиньяж 100%; текст Regular, 120% */
+.kicker{font-weight:700;font-size:26px;letter-spacing:.12em;text-transform:uppercase;line-height:1.2;opacity:.85;}
+.title{font-weight:900;font-size:78px;line-height:1.0;letter-spacing:-.01em;}
+.quote{font-weight:500;font-size:46px;line-height:1.2;}
+.quote-lead{font-weight:700;font-size:46px;line-height:1.2;}
+.body{font-weight:400;font-size:34px;line-height:1.2;}
+.meta{font-weight:400;font-size:24px;line-height:1.25;opacity:.8;}
+
+.spacer{flex:1;}
+.rule{height:4px;width:96px;background:currentColor;opacity:.9;margin:28px 0;}
+
+/* логотип-блок */
+.logo{display:flex;align-items:center;gap:20px;}
+.logo img{height:92px;width:auto;display:block;}
+.logo .name{font-weight:700;font-size:22px;letter-spacing:.1em;line-height:1.15;text-transform:uppercase;}
+
+/* плашка под текст поверх паттерна */
+.plate{background:rgba(30,31,30,.55);padding:44px 48px;border-radius:2px;}
