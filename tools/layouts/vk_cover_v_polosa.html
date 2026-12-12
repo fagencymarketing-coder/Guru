@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<title>Обложка ВК — орнамент полосой</title><link rel="stylesheet" href="brand.css">
+<style>
+  /* Фактура бренда — паттерн из перьев (белый на оранжевом) — работает полем,
+     а не декором. Типографика лежит на ровной плашке, чтобы не спорить с орнаментом.
+     Фигура уходит за нижний край: кадр перестаёт быть аппликацией.
+     Нижний левый угол свободен под аватар. Безопасная зона 1196×400 (x 197…1393, y 65…465). */
+  body{background:var(--white);color:var(--black);}
+  .pat{position:absolute;background:url(../../assets/brand/patterns/pattern-02.png) 50% 50%/1250px auto;}
+  .photo{position:absolute;z-index:3;}
+  .hh{font-weight:500;font-size:22px;letter-spacing:.22em;text-transform:uppercase;}
+  .name{font-weight:700;font-size:47px;line-height:1.12;letter-spacing:.01em;margin-top:24px;}
+  .rule{height:4px;width:124px;background:var(--red);margin:30px 0 24px;}
+  .fine{font-weight:400;font-size:17px;line-height:1.45;max-width:580px;}
+  .hh{color:var(--red);}
+  .block{position:absolute;left:241px;top:92px;z-index:4;}
+</style></head>
+<body data-w="1590" data-h="530">
+  <div class="pat" style="right:0;top:0;width:430px;height:530px;z-index:1;"></div>
+  <img class="photo" src="../../assets/photo/gurumaharaj_mic_trim.png" style="right:230px;top:70px;height:460px;">
+  <div class="block">
+    <div class="hh">Его Святейшество</div>
+    <div class="name">Бхакти Бхагаватамрита<br>Кешава Свами Махарадж</div>
+    <div class="rule"></div>
+    <div class="fine">Страницу ведут ученики инициирующего Гуру&nbsp;— Е.С. Бхакти Бхагаватамрита
+      Кешава Свами Махараджа (Владимира Ивлева) и сайт www.bbks.online</div>
+  </div>
+</body></html>

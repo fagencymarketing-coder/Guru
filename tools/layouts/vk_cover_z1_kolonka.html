@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<title>Обложка ВК — колонка и портрет</title><link rel="stylesheet" href="brand.css">
+<style>
+  /* Пропорция цвета — как на развороте брендбука: оранжевая колонка слева
+     примерно на треть кадра, остальное белое, типографика чёрная.
+     Композиция — как в референсе: портрет в круге слева, имя справа,
+     тонкие линейные дуги вместо декора.
+     Круг стоит выше аватара ВК (x 128…305, y 485…530) и его не задевает.
+     Безопасная зона 1196×400 (x 197…1393, y 65…465). */
+  body{background:var(--white);color:var(--black);}
+  .col{position:absolute;left:0;top:0;width:460px;height:530px;background:var(--orange);z-index:1;}
+  .arc{position:absolute;border-radius:50%;box-sizing:border-box;border:2px solid var(--orange);z-index:1;}
+  .disc{position:absolute;left:48px;top:76px;width:378px;height:378px;border-radius:50%;
+         overflow:hidden;background:var(--white);z-index:3;}
+  .disc img{position:absolute;width:406px;left:44px;top:57px;}
+  .block{position:absolute;left:600px;top:112px;width:700px;z-index:3;}
+  .hh{font-weight:500;font-size:21px;letter-spacing:.24em;text-transform:uppercase;color:var(--red);}
+  .name{font-weight:700;font-size:52px;line-height:1.1;letter-spacing:.01em;margin-top:22px;}
+  .rule{height:3px;width:120px;background:var(--orange);margin:28px 0 22px;}
+  .fine{font-weight:400;font-size:16px;line-height:1.5;max-width:620px;}
+</style></head>
+<body data-w="1590" data-h="530">
+  <div class="col"></div>
+  <div class="arc" style="left:1370px;top:-95px;width:300px;height:300px;"></div>
+  <div class="arc" style="left:1360px;top:-105px;width:430px;height:430px;"></div>
+  <div class="arc" style="left:1375px;top:-110px;width:190px;height:190px;"></div>
+  <div class="arc" style="left:28px;top:56px;width:418px;height:418px;border-color:rgba(255,255,255,.9);z-index:2;"></div>
+  <div class="disc"><img src="../../assets/photo/gurumaharaj_mic_trim.png" alt=""></div>
+  <div class="block">
+    <div class="hh">Его Святейшество</div>
+    <div class="name">Бхакти Бхагаватамрита<br>Кешава Свами Махарадж</div>
+    <div class="rule"></div>
+    <div class="fine">Страницу ведут ученики инициирующего Гуру&nbsp;— Е.С.&nbsp;Бхакти Бхагаватамрита
+      Кешава Свами Махараджа (Владимира Ивлева) и сайт www.bbks.online</div>
+  </div>
+</body></html>
