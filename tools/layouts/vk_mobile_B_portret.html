@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<title>Живая обложка ВК — кадр B, портрет</title><link rel="stylesheet" href="brand.css">
+<style>
+  /* Кадр-портрет. Лицо поставлено в безопасную полосу y 900…1330, которая видна
+     и не перекрыта в обоих состояниях. Фигура сдвинута вправо: аватарка ВК
+     занимает x 49…352, и при центральной фигуре два лица сталкиваются.
+     Свободная зона справа от аватарки — x 360…980. */
+  body{background:linear-gradient(170deg, #ffffff 0%, #ffffff 46%, #ff8234 100%);
+       color:var(--black);}
+  .photo{position:absolute;left:360px;top:947px;height:806px;z-index:2;}
+  .stroke{position:absolute;left:375px;top:770px;width:330px;height:auto;z-index:3;}
+</style></head>
+<body data-w="1080" data-h="1920">
+  <!-- Верх кадра (y < 600) виден только в развёрнутом состоянии: в свёрнутом
+       ВК его отрезает. Поэтому здесь только декор, ничего значимого. -->
+  <img src="../../assets/brand/feathers/pero_orange.png"
+       style="position:absolute;left:-150px;top:-120px;width:480px;height:781px;opacity:.18;transform:rotate(18deg);z-index:1;">
+  <img src="../../assets/brand/feathers/pero_orange.png"
+       style="position:absolute;right:-190px;top:60px;width:430px;height:700px;opacity:.14;transform:rotate(-24deg);z-index:1;">
+  <img class="photo" src="../../assets/photo/gurumaharaj_mic_2x.png" alt="">
+  <img class="stroke" src="../../assets/brand/feathers/pero_orange_horiz.png" alt="">
+</body></html>
