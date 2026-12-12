@@ -1,34 +1,25 @@
 <!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
-<title>Живая обложка ВК — кадр A, имя</title><link rel="stylesheet" href="brand.css">
+<title>Живая обложка — имя на градиенте</title><link rel="stylesheet" href="brand.css">
 <style>
-  /* Снято с мокапа по реальным скриншотам.
-     Развёрнутое: обложка масштабируется по высоте, бока срезаются — видно x 98…981.
-     Свёрнутое: ВК отрезает верхние 600 px и прижимает остаток к низу шапки.
-     Хром в обоих состояниях ложится на одни и те же места обложки:
-       y 600…893  — статусбар и кнопки навигации (в свёрнутом),
-       y 1334…1595 при x 49…352 — аватарка,
-       y 1588…1920 — название группы и кнопки.
-     Полоса, видимая и свободная в обоих состояниях: y 900…1330.
-     Весь текст держим в ней. Градиент только белый↔оранжевый. */
-  body{background:linear-gradient(170deg, #ffffff 0%, #ffffff 46%, #ff8234 100%);
-       color:var(--black);}
-  .block{position:absolute;left:160px;top:900px;width:760px;height:430px;z-index:3;
+  /* Живая обложка ВК 1080×1920.
+     Свёрнутое состояние кадрирует иначе, чем развёрнутое: обложка кроется
+     с обрезкой по бокам, видна полоса y 371…1560, и аватарка стоит на другой
+     высоте обложки — y 1018…1268 при x 97…348 (в развёрнутом: y 1355…1570).
+     Запрещено: y < 743 (статусбар и кнопки навигации в свёрнутом),
+     y > 1228 (название группы и кнопки в свёрнутом), и блок аватарки.
+     Свободно на всю ширину: y 750…1010. Правее x 360 — до y 1220. */
+  body{background:linear-gradient(170deg,#ffffff 0%,#ffffff 40%,#ff8234 100%);color:var(--black);}
+  .safe{position:absolute;left:160px;top:750px;width:760px;height:260px;z-index:4;
          text-align:center;display:flex;flex-direction:column;justify-content:center;}
-  .hh{color:var(--red);font-weight:500;font-size:30px;letter-spacing:.24em;
-      text-transform:uppercase;}
-  .name{font-weight:700;font-size:56px;line-height:1.16;letter-spacing:.01em;margin-top:28px;}
-  .stroke{display:block;width:330px;height:auto;margin:0 auto 34px;}
+  .hh{color:var(--red);font-weight:500;font-size:28px;letter-spacing:.24em;text-transform:uppercase;}
+  .name{font-weight:700;font-size:48px;line-height:1.16;letter-spacing:.01em;margin-top:20px;}
+  .stroke{display:block;width:170px;height:auto;margin:0 auto 18px;}
+  .fine{font-weight:400;font-size:26px;line-height:1.5;}
+  .site{font-weight:700;font-size:34px;margin-top:24px;}
+
 </style></head>
 <body data-w="1080" data-h="1920">
-  <!-- Верх кадра (y < 600) виден только в развёрнутом состоянии: в свёрнутом
-       ВК его отрезает. Поэтому здесь только декор, ничего значимого. -->
-  <img src="../../assets/brand/feathers/pero_orange.png"
-       style="position:absolute;left:-150px;top:-120px;width:480px;height:781px;opacity:.18;transform:rotate(18deg);z-index:1;">
-  <img src="../../assets/brand/feathers/pero_orange.png"
-       style="position:absolute;right:-190px;top:60px;width:430px;height:700px;opacity:.14;transform:rotate(-24deg);z-index:1;">
-  <div class="block">
-    <img class="stroke" src="../../assets/brand/feathers/pero_orange_horiz.png" alt="">
-    <div class="hh">Его Святейшество</div>
-    <div class="name">Бхакти Бхагаватамрита<br>Кешава Свами Махарадж</div>
-  </div>
+  <img src="../../assets/brand/feathers/pero_orange.png" style="position:absolute;left:-170px;top:-140px;width:460px;height:748px;opacity:.16;transform:rotate(18deg);z-index:1;">
+  <img src="../../assets/brand/feathers/pero_orange.png" style="position:absolute;right:-200px;top:1180px;width:430px;height:700px;opacity:.16;transform:rotate(-24deg);z-index:1;">
+  <div class="safe"><img class="stroke" src="../../assets/brand/feathers/pero_orange_horiz.png" alt=""><div class="hh">Его Святейшество</div><div class="name">Бхакти Бхагаватамрита<br>Кешава Свами Махарадж</div></div>
 </body></html>
