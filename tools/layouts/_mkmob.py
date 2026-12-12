@@ -47,11 +47,18 @@ def w(n, **k):
 w('vk_mobile_A_imya.html', title='Живая обложка — имя на градиенте', bg=GRAD,
   body=deco('orange', '.16') + f'\n  <div class="safe">{STROKE}{KICK}{NAME}</div>')
 
+# C — оранжевое поле. Крупного пера нет сознательно: чистой полосы под него
+# в обоих состояниях не существует (сверху кадр режется на y 371 и до y 743
+# перекрыт интерфейсом, снизу с y 1228 — название и кнопки, между ними аватарка).
+# Перо работает двумя способами: росчерк внутри безопасной зоны — его никогда
+# не режет, и крупное перо-подложка на .10, уходящее за правый край как фактура.
+STROKE_W = ('<img class="stroke" src="../../assets/brand/feathers/pero_white_horiz.png" alt="">')
 w('vk_mobile_C_orange.html', title='Живая обложка — оранжевое поле',
   bg='background:var(--orange)', hh='var(--black)',
-  body='  <img src="../../assets/brand/feathers/pero_white.png" style="position:absolute;'
-       'left:325px;top:40px;width:430px;height:700px;opacity:.5;z-index:1;">\n'
-       f'  <div class="safe">{KICK}{NAME}</div>')
+  extra='  .stroke{width:230px;}',
+  body='  <img src="../../assets/brand/feathers/pero_white_trim.png" style="position:absolute;'
+       'right:-230px;top:120px;width:700px;height:1796px;opacity:.10;z-index:1;">\n'
+       f'  <div class="safe">{STROKE_W}{KICK}{NAME}</div>')
 
 w('vk_mobile_D_pattern.html', title='Живая обложка — паттерн и плашка',
   bg='background:url(../../assets/brand/patterns/pattern-02.png) 50% 50%/620px auto',
