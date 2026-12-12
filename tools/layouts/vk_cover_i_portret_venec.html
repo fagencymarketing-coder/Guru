@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<title>Обложка ВК — портрет и венец</title><link rel="stylesheet" href="brand.css">
+<style>
+  /* Чёрный фон: светлые одежды и лицо на нём читаются лучше всего.
+     За портретом — одно крупное оранжевое перо кропом (оранжевое по чёрному
+     есть в паттернах брендбука). Текст белый: контраст к чёрному максимальный.
+     Только плашечные фирменные цвета. Безопасная зона 1196×400. */
+  body{background:var(--black);color:var(--white);}
+  .pf{position:absolute;z-index:1;}
+  .bigfeather{position:absolute;right:-110px;top:-165px;width:600px;transform:rotate(14deg);z-index:1;}
+  .photo{position:absolute;right:205px;top:34px;height:496px;z-index:2;}
+
+  .safe{position:absolute;left:197px;top:65px;width:1196px;height:400px;z-index:3;padding:0 44px;}
+  .block{position:absolute;left:44px;top:10px;}
+  .top{display:flex;align-items:center;gap:20px;margin-bottom:20px;}
+  .top img{height:52px;}
+  .top .kicker{font-size:21px;color:var(--orange);margin:0;}
+  .name-big{font-weight:900;font-size:52px;line-height:1.0;max-width:620px;}
+  .bar{height:5px;width:110px;background:var(--orange);margin:22px 0 16px;}
+  .sub{font-weight:500;font-size:23px;line-height:1.35;}
+  .fine{position:absolute;left:44px;bottom:8px;max-width:640px;
+         font-weight:400;font-size:17px;line-height:1.35;}
+</style></head>
+<body data-w="1590" data-h="530">
+  <img class="bigfeather" src="../../assets/brand/feathers/pero_orange.png" alt="">
+  <img class="photo" src="../../assets/photo/gurumaharaj_mic_trim.png" alt="">
+  <div class="safe">
+    <div class="block">
+      <div class="top">
+        <img src="../../assets/brand/logo/logo_mark_white.png" alt="">
+        <div class="kicker">Официальная страница</div>
+      </div>
+      <div class="name-big">Е.С. Бхакти Бхагаватамрита<br>Кешава Свами</div>
+      <div class="bar"></div>
+      <div class="sub">Ежедневные лекции по «Шримад-Бхагаватам»</div>
+    </div>
+    <div class="fine">Страницу ведут ученики инициирующего Гуру&nbsp;— Е.С. Бхакти Бхагаватамрита
+      Кешава Свами Махараджа (Владимира Ивлева) и сайт www.bbks.online</div>
+  </div>
+</body></html>
