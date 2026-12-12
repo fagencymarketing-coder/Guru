@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<title>Обложка ВК — цветовые пропорции</title><link rel="stylesheet" href="brand.css">
+<style>
+  /* Соотношение цвета по брендбуку: оранжевый ~33%, красный ~25%, белый ~25%,
+     серый ~9%, чёрный ~8% — разложено вертикальными полями по ширине 1590.
+     Безопасная зона 1196×400 (x 197…1393, y 65…465). */
+  body{background:var(--white);color:var(--black);}
+  .fields{position:absolute;inset:0;z-index:0;display:flex;}
+  .f-orange{width:525px;background:var(--orange);}
+  .f-red   {width:397px;background:var(--red);}
+  .f-white {width:397px;background:var(--white);}
+  .f-gray  {width:143px;background:var(--gray);}
+  .f-black {width:128px;background:var(--black);}
+
+  .mark{position:absolute;left:262px;top:50%;transform:translate(-50%,-50%);height:250px;z-index:2;}
+  .feather{position:absolute;z-index:2;}
+  .feather.red{top:-140px;left:575px;width:300px;opacity:.45;transform:rotate(10deg);}
+
+  .txt{position:absolute;left:955px;top:50%;transform:translateY(-50%);width:340px;z-index:3;}
+  .name-big{font-weight:900;font-size:40px;line-height:1.0;}
+  .bar{height:5px;width:74px;background:var(--red);margin:20px 0 18px;}
+  .sub{font-weight:500;font-size:21px;line-height:1.35;}
+</style></head>
+<body data-w="1590" data-h="530">
+  <div class="fields">
+    <div class="f-orange"></div><div class="f-red"></div>
+    <div class="f-white"></div><div class="f-gray"></div><div class="f-black"></div>
+  </div>
+  <img class="mark" src="../../assets/brand/logo/logo_mark_white.png" alt="">
+  <img class="feather red"  src="../../assets/brand/feathers/pero_white.png" alt="">
+  <div class="txt">
+    <div class="name-big">Е.С. Бхакти<br>Бхагаватамрита<br>Кешава Свами</div>
+    <div class="bar"></div>
+    <div class="sub">Лекции, книги<br>и программы · bbks.online</div>
+  </div>
+</body></html>
