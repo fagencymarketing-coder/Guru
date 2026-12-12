@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<title>Обложка ВК — страница духовного учителя, тёмная</title><link rel="stylesheet" href="brand.css">
+<style>
+  /* Веер из перьев за фигурой: белые и оранжевые вперемежку — оранжевый
+     перекликается с круглым аватаром страницы. Знака на обложке нет:
+     он уже стоит аватаром прямо под ней.
+     Нижний левый угол оставлен пустым — его перекрывает аватар.
+     Безопасная зона 1196×400 (x 197…1393, y 65…465). */
+  body{background:var(--black);color:var(--white);}
+  .pf{position:absolute;z-index:1;}
+  .photo{position:absolute;right:215px;top:80px;height:450px;z-index:2;}
+
+  .safe{position:absolute;left:197px;top:65px;width:1196px;height:400px;z-index:3;padding:0 44px;}
+  .block{position:absolute;left:44px;top:46px;max-width:660px;}
+  .hh{color:var(--orange);font-weight:400;font-size:23px;letter-spacing:.22em;text-transform:uppercase;
+       margin-bottom:26px;}
+  .name{font-weight:700;font-size:46px;line-height:1.14;letter-spacing:.01em;}
+  .rule{height:2px;width:132px;background:var(--orange);margin:30px 0 24px;}
+  .fine{font-weight:400;font-size:17px;line-height:1.45;max-width:600px;}
+</style></head>
+<body data-w="1590" data-h="530">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:1089px;top:110px;width:221px;height:360px;transform-origin:50% 100%;transform:rotate(-78deg);">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:1071px;top:50px;width:258px;height:420px;transform-origin:50% 100%;transform:rotate(-62deg);">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:1059px;top:10px;width:283px;height:460px;transform-origin:50% 100%;transform:rotate(-45deg);">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:1056px;top:0px;width:289px;height:470px;transform-origin:50% 100%;transform:rotate(-28deg);">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:1058px;top:8px;width:284px;height:462px;transform-origin:50% 100%;transform:rotate(-12deg);">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:1058px;top:8px;width:284px;height:462px;transform-origin:50% 100%;transform:rotate(12deg);">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:1056px;top:0px;width:289px;height:470px;transform-origin:50% 100%;transform:rotate(28deg);">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:1059px;top:10px;width:283px;height:460px;transform-origin:50% 100%;transform:rotate(45deg);">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:1071px;top:50px;width:258px;height:420px;transform-origin:50% 100%;transform:rotate(62deg);">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:1089px;top:110px;width:221px;height:360px;transform-origin:50% 100%;transform:rotate(78deg);">
+  <img class="photo" src="../../assets/photo/gurumaharaj_mic_trim.png" alt="">
+  <div class="safe">
+    <div class="block">
+      <div class="hh">Его Святейшество</div>
+      <div class="name">Бхакти Бхагаватамрита<br>Кешава Свами Махарадж</div>
+      <div class="rule"></div>
+      <div class="fine">Страницу ведут ученики инициирующего Гуру&nbsp;— Е.С. Бхакти Бхагаватамрита
+        Кешава Свами Махараджа (Владимира Ивлева) и сайт www.bbks.online</div>
+    </div>
+  </div>
+</body></html>
