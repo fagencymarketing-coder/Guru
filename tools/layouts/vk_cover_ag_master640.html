@@ -5,13 +5,13 @@
      Редактор показывает две рамки («Телефон» и «Компьютер») и затемняет то,
      что в них не попадает; кадр 1590×530 оказывался ниже рамки, и надстрочник
      уходил под обрез. Здесь фон и фигура уходят за верхний и нижний край,
-     а весь текст лежит в центральной полосе 1196×400 (x 197…1393, y 120…520),
+     а весь текст лежит в центральной полосе 1196×400 (x 197…1393, y 162…562),
      которая остаётся внутри любого кропа.
      Градиент только белый↔оранжевый: промежуточные тона — осветления #ff8234. */
   body{background:linear-gradient(155deg, #ffffff 0%, #ffffff 46%, #ff8234 100%);
        color:var(--black);}
-  .photo{position:absolute;right:215px;top:80px;height:560px;z-index:2;}
-  .safe{position:absolute;left:197px;top:120px;width:1196px;height:400px;z-index:3;padding:0 44px;}
+  .photo{position:absolute;right:215px;top:124px;height:516px;z-index:2;}
+  .safe{position:absolute;left:197px;top:162px;width:1196px;height:400px;z-index:3;padding:0 44px;}
   .block{position:absolute;left:44px;top:16px;max-width:700px;}
   .hh{color:var(--red);font-weight:500;font-size:23px;letter-spacing:.22em;text-transform:uppercase;}
   .name{font-weight:700;font-size:46px;line-height:1.14;letter-spacing:.01em;margin-top:22px;}
