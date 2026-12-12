@@ -17,7 +17,7 @@ HEAD = '''<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
 </style></head>
 <body data-w="1590" data-h="530">
 '''
-FINE = ('Страницу ведут ученики инициирующего Гуру&nbsp;— Е.С. Бхакти Бхагаватамрита\n'
+FINE = ('Группу ведут ученики инициирующего Гуру&nbsp;— Е.С. Бхакти Бхагаватамрита\n'
         '        Кешава Свами Махараджа (Владимира Ивлева) и сайт www.bbks.online')
 
 def feather(h, x, ybottom, angle, color='orange', cls='pf'):

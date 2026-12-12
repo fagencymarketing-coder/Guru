@@ -28,7 +28,7 @@ HEAD = '''<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
     <div class="hh">Его Святейшество</div>
     <div class="name">Бхакти Бхагаватамрита<br>Кешава Свами Махарадж</div>
     <div class="rule"></div>
-    <div class="fine">Страницу ведут ученики инициирующего Гуру&nbsp;— Е.С.&nbsp;Бхакти Бхагаватамрита
+    <div class="fine">Группу ведут ученики инициирующего Гуру&nbsp;— Е.С.&nbsp;Бхакти Бхагаватамрита
       Кешава Свами Махараджа (Владимира Ивлева) и сайт www.bbks.online</div>
   </div>
 </body></html>
