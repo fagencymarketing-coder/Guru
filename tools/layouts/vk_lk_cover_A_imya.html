@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<title>Обложка личной страницы — имя</title><link rel="stylesheet" href="brand.css">
+<style>
+  /* Обложка личной страницы ВК (ПК), 1920×768.
+     Снято со скриншота страницы: видна полоса y 0…475, ниже обложку
+     закрывает карточка профиля; аватарка занимает x 30…368, y 305…643.
+     Значит безопасно: y 60…290 на всю ширину и y 60…450 правее x 420. */
+  body{background:linear-gradient(150deg,#ffffff 0%,#ffffff 44%,#ff8234 100%);
+       color:var(--black);}
+  .pf{position:absolute;right:-150px;top:-230px;width:760px;height:1236px;
+      opacity:.17;transform:rotate(14deg);}
+  .block{position:absolute;left:120px;top:52px;width:1300px;}
+  .hh{color:var(--red);font-weight:500;font-size:25px;letter-spacing:.24em;
+      text-transform:uppercase;}
+  .name{font-weight:700;font-size:62px;line-height:1.12;letter-spacing:.01em;
+        margin-top:24px;}
+  .stroke{position:absolute;left:1180px;top:150px;width:460px;height:auto;}
+</style></head>
+<body data-w="1920" data-h="768">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange_trim.png" alt="">
+  <img class="stroke" src="../../assets/brand/feathers/pero_orange_horiz.png" alt="">
+  <div class="block">
+    <div class="hh">Его Святейшество</div>
+    <div class="name">Бхакти Бхагаватамрита<br>Кешава Свами Махарадж</div>
+  </div>
+</body></html>
