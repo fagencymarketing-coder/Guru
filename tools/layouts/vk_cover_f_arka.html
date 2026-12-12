@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<title>Обложка ВК — арка</title><link rel="stylesheet" href="brand.css">
+<style>
+  /* Симметричная арка: два веера перьев вырастают из нижних углов и обрамляют имя.
+     Фон — фирменный чёрный с тёплым подсветом; перья оранжевые.
+     Безопасная зона 1196×400 (x 197…1393, y 65…465). */
+  body{background:var(--black);color:var(--white);}
+  .sky{position:absolute;inset:0;z-index:0;
+        background:radial-gradient(125% 165% at 50% 118%, #ff8234 0%, #ce3b2c 30%, #1e1f1e 80%);}
+  .pf{position:absolute;z-index:1;}
+  .floor{position:absolute;left:0;right:0;bottom:0;height:170px;z-index:3;
+          background:linear-gradient(to top, rgba(30,31,30,.78), rgba(30,31,30,0));}
+  .glow{position:absolute;left:570px;top:-120px;width:450px;height:450px;z-index:2;
+         background:radial-gradient(closest-side, rgba(255,130,52,.5), rgba(255,130,52,0) 72%);}
+  .vignette{position:absolute;inset:0;z-index:3;
+    background:radial-gradient(92% 140% at 50% 52%, rgba(30,31,30,0) 44%, rgba(30,31,30,.62) 100%);}
+
+  .safe{position:absolute;left:197px;top:65px;width:1196px;height:400px;z-index:4;
+         display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;}
+  .mark{width:124px;margin-bottom:24px;filter:drop-shadow(0 0 30px rgba(255,130,52,.75));}
+  .name-big{font-weight:900;font-size:52px;line-height:1.0;text-shadow:0 3px 26px rgba(30,31,30,.7);}
+  .sub{font-weight:500;font-size:23px;line-height:1.4;margin-top:20px;letter-spacing:.02em;}
+  .bar{height:3px;width:120px;background:var(--orange);margin:22px 0 0;opacity:.9;}
+</style></head>
+<body data-w="1590" data-h="530">
+  <div class="sky"></div>
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:33px;top:130px;width:344px;height:560px;transform-origin:50% 100%;transform:rotate(-62deg);opacity:0.4;">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:8px;top:50px;width:393px;height:640px;transform-origin:50% 100%;transform:rotate(-44deg);opacity:0.56;">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:-7px;top:0px;width:424px;height:690px;transform-origin:50% 100%;transform:rotate(-27deg);opacity:0.8;">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:14px;top:70px;width:381px;height:620px;transform-origin:50% 100%;transform:rotate(-12deg);opacity:0.6;">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:45px;top:170px;width:320px;height:520px;transform-origin:50% 100%;transform:rotate(2deg);opacity:0.4;">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:1213px;top:130px;width:344px;height:560px;transform-origin:50% 100%;transform:rotate(62deg);opacity:0.4;">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:1188px;top:50px;width:393px;height:640px;transform-origin:50% 100%;transform:rotate(44deg);opacity:0.56;">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:1173px;top:0px;width:424px;height:690px;transform-origin:50% 100%;transform:rotate(27deg);opacity:0.8;">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:1194px;top:70px;width:381px;height:620px;transform-origin:50% 100%;transform:rotate(12deg);opacity:0.6;">
+  <img class="pf" src="../../assets/brand/feathers/pero_orange.png" style="left:1225px;top:170px;width:320px;height:520px;transform-origin:50% 100%;transform:rotate(-2deg);opacity:0.4;">
+  <div class="glow"></div>
+  <div class="floor"></div>
+  <div class="vignette"></div>
+  <div class="safe">
+    <img class="mark" src="../../assets/brand/logo/logo_mark_white.png" alt="">
+    <div class="name-big">Е.С. Бхакти Бхагаватамрита Кешава Свами</div>
+    <div class="bar"></div>
+    <div class="sub">bbks.online · Telegram @BBKS_ch · канал «Светоч» @svetochKeshava</div>
+  </div>
+</body></html>
